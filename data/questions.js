@@ -1,4 +1,4 @@
-// بنك الأسئلة الكامل: 72 سؤالاً مطابقة لجميع صفحات الدفتر الـ 44 ومحقّقة رياضياً 100%
+// بنك الأسئلة الكامل: 74 سؤالاً مطابقة لجميع صفحات الدفتر الـ 44 ومحقّقة رياضياً 100%
 window.QUESTIONS = [
   // ==================== الوحدة 1: المجموعات ====================
   {
@@ -554,7 +554,7 @@ window.QUESTIONS = [
     unit: "matrices",
     page: "IMG-2547",
     tags: ["مهم"],
-    prompt: `ما رتبة المصفوفة التالية؟ ${M.inline("A =")} ${M.mat([[2, 3, 5], [0, -9, 8]])}`,
+    prompt: `ما رتبة المصفوفة التالية؟ ${M.eq(`<span>A =</span> ${M.mat([[2, 3, 5], [0, -9, 8]])}`)}`,
     options: [
       M.inline("3 × 2"),
       M.inline("2 × 3"),
@@ -569,7 +569,7 @@ window.QUESTIONS = [
     unit: "matrices",
     page: "IMG-2547",
     tags: ["مهم"],
-    prompt: `ما رتبة المصفوفة التالية؟ ${M.inline("B =")} ${M.mat([[7, -5], [2, 1], [0, 4]])}`,
+    prompt: `ما رتبة المصفوفة التالية؟ ${M.eq(`<span>B =</span> ${M.mat([[7, -5], [2, 1], [0, 4]])}`)}`,
     options: [
       M.inline("2 × 3"),
       M.inline("3 × 3"),
@@ -584,7 +584,7 @@ window.QUESTIONS = [
     unit: "matrices",
     page: "IMG-2548",
     tags: ["مهم"],
-    prompt: `ما رتبة المصفوفة العمودية التالية؟ ${M.inline("D =")} ${M.mat([[8], [3], [-2]])}`,
+    prompt: `ما رتبة المصفوفة العمودية التالية؟ ${M.eq(`<span>D =</span> ${M.mat([[8], [3], [-2]])}`)}`,
     options: [
       M.inline("1 × 3"),
       M.inline("3 × 1"),
@@ -599,7 +599,7 @@ window.QUESTIONS = [
     unit: "matrices",
     page: "IMG-2549",
     tags: ["نهائي"],
-    prompt: `إذا كان ${M.inline("A =")} ${M.mat([[2, -8, 4], [1, 0, -5]])} و ${M.inline("B =")} ${M.mat([[3, -2, 7], [-9, -4, 5]])}، فأوجد ${M.inline("A + B")}:`,
+    prompt: `إذا كان ${M.eq(`<span>A =</span> ${M.mat([[2, -8, 4], [1, 0, -5]])}`)} و ${M.eq(`<span>B =</span> ${M.mat([[3, -2, 7], [-9, -4, 5]])}`)}، فأوجد ${M.inline("A + B")}:`,
     options: [
       M.mat([[5, -10, 11], [-8, -4, 0]]),
       M.mat([[5, -6, 11], [10, -4, 0]]),
@@ -607,14 +607,14 @@ window.QUESTIONS = [
       M.mat([[5, -10, 11], [-8, 4, 10]])
     ],
     answer: 0,
-    explanation: "نجمع كل عنصر مع نظيره: الصف الأول (2+3=5، −8−2=−10، 4+7=11)، الصف الثاني (1−9=−8، 0−4=−4، −5+5=0)."
+    explanation: `نجمع كل عنصر مع نظيره:<br>• الصف الأول: ${M.inline("2+3 = 5")} ، ${M.inline("−8+(−2) = −10")} ، ${M.inline("4+7 = 11")}<br>• الصف الثاني: ${M.inline("1+(−9) = −8")} ، ${M.inline("0+(−4) = −4")} ، ${M.inline("−5+5 = 0")}.`
   },
   {
     id: 41,
     unit: "matrices",
     page: "IMG-2549",
     tags: ["شهري"],
-    prompt: `لنفس المصفوفتين ${M.inline("A =")} ${M.mat([[2, -8, 4], [1, 0, -5]])} و ${M.inline("B =")} ${M.mat([[3, -2, 7], [-9, -4, 5]])}، أوجد ${M.inline("A − B")}:`,
+    prompt: `لنفس المصفوفتين ${M.eq(`<span>A =</span> ${M.mat([[2, -8, 4], [1, 0, -5]])}`)} و ${M.eq(`<span>B =</span> ${M.mat([[3, -2, 7], [-9, -4, 5]])}`)}، أوجد ${M.inline("A − B")}:`,
     options: [
       M.mat([[5, -10, 11], [-8, -4, 0]]),
       M.mat([[-1, -6, -3], [10, 4, -10]]),
@@ -622,29 +622,29 @@ window.QUESTIONS = [
       M.mat([[1, 6, 3], [-10, -4, 10]])
     ],
     answer: 1,
-    explanation: "نعكس إشارات B ثم نجمع مع A: (2−3=−1، −8+2=−6، 4−7=−3) و (1+9=10، 0+4=4، −5−5=−10)."
+    explanation: `نعكس إشارات ${M.inline("B")} ثم نجمع مع ${M.inline("A")}:<br>• الصف الأول: ${M.inline("2−3 = −1")} ، ${M.inline("−8+2 = −6")} ، ${M.inline("4−7 = −3")}<br>• الصف الثاني: ${M.inline("1+9 = 10")} ، ${M.inline("0+4 = 4")} ، ${M.inline("−5−5 = −10")}.`
   },
   {
     id: 42,
     unit: "matrices",
     page: "IMG-2554",
     tags: [],
-    prompt: `إذا كان ${M.inline("A =")} ${M.mat([[8, -2], [-5, 4]])} و ${M.inline("B =")} ${M.mat([[2, -12], [-10, 6]])}، فأوجد ${M.inline("A + B")} و ${M.inline("A − B")}:`,
+    prompt: `إذا كان ${M.eq(`<span>A =</span> ${M.mat([[8, -2], [-5, 4]])}`)} و ${M.eq(`<span>B =</span> ${M.mat([[2, -12], [-10, 6]])}`)}، فأوجد ${M.inline("A + B")} و ${M.inline("A − B")}:`,
     options: [
-      `${M.inline("A+B =")} ${M.mat([[10, -14], [-15, 10]])} ، ${M.inline("A−B =")} ${M.mat([[6, 10], [5, -2]])}`,
-      `${M.inline("A+B =")} ${M.mat([[10, 10], [-15, 10]])} ، ${M.inline("A−B =")} ${M.mat([[6, -14], [5, -2]])}`,
-      `${M.inline("A+B =")} ${M.mat([[6, 10], [5, -2]])} ، ${M.inline("A−B =")} ${M.mat([[10, -14], [-15, 10]])}`,
-      `${M.inline("A+B =")} ${M.mat([[10, -14], [5, 10]])} ، ${M.inline("A−B =")} ${M.mat([[6, 10], [-15, -2]])}`
+      `${M.eq(`<span>A+B =</span> ${M.mat([[10, -14], [-15, 10]])}`)} &nbsp;،&nbsp; ${M.eq(`<span>A−B =</span> ${M.mat([[6, 10], [5, -2]])}`)}`,
+      `${M.eq(`<span>A+B =</span> ${M.mat([[10, 10], [-15, 10]])}`)} &nbsp;،&nbsp; ${M.eq(`<span>A−B =</span> ${M.mat([[6, -14], [5, -2]])}`)}`,
+      `${M.eq(`<span>A+B =</span> ${M.mat([[6, 10], [5, -2]])}`)} &nbsp;،&nbsp; ${M.eq(`<span>A−B =</span> ${M.mat([[10, -14], [-15, 10]])}`)}`,
+      `${M.eq(`<span>A+B =</span> ${M.mat([[10, -14], [5, 10]])}`)} &nbsp;،&nbsp; ${M.eq(`<span>A−B =</span> ${M.mat([[6, 10], [-15, -2]])}`)}`
     ],
     answer: 0,
-    explanation: "في الجمع: 8+2=10، −2+(−12)=−14، −5+(−10)=−15، 4+6=10. وفي الطرح: 8−2=6، −2−(−12)=10، −5−(−10)=5، 4−6=−2."
+    explanation: `• في الجمع: ${M.inline("8+2 = 10")} ، ${M.inline("−2+(−12) = −14")} ، ${M.inline("−5+(−10) = −15")} ، ${M.inline("4+6 = 10")}.<br>• في الطرح: ${M.inline("8−2 = 6")} ، ${M.inline("−2−(−12) = 10")} ، ${M.inline("−5−(−10) = 5")} ، ${M.inline("4−6 = −2")}.`
   },
   {
     id: 43,
     unit: "matrices",
     page: "IMG-2550",
     tags: ["مهم"],
-    prompt: `احسب حاصل ضرب المصفوفتين ${M.inline("A × B")} حيث ${M.inline("A =")} ${M.mat([[2, 8, 1], [3, 0, 4]])} و ${M.inline("B =")} ${M.mat([[5, 3], [1, 0], [2, 4]])}:`,
+    prompt: `احسب حاصل ضرب المصفوفتين ${M.inline("A × B")} حيث ${M.eq(`<span>A =</span> ${M.mat([[2, 8, 1], [3, 0, 4]])}`)} و ${M.eq(`<span>B =</span> ${M.mat([[5, 3], [1, 0], [2, 4]])}`)}:`,
     options: [
       M.mat([[20, 10], [23, 25]]),
       M.mat([[20, 10], [13, 25]]),
@@ -652,14 +652,14 @@ window.QUESTIONS = [
       M.mat([[18, 10], [23, 16]])
     ],
     answer: 0,
-    explanation: "الصف1×العمود1: 2(5)+8(1)+1(2)=20. الصف1×العمود2: 2(3)+8(0)+1(4)=10. الصف2×العمود1: 3(5)+0(1)+4(2)=15+0+8=23. الصف2×العمود2: 3(3)+0(0)+4(4)=25."
+    explanation: `• الصف 1 × العمود 1: ${M.inline("2(5) + 8(1) + 1(2) = 10 + 8 + 2 = 20")}<br>• الصف 1 × العمود 2: ${M.inline("2(3) + 8(0) + 1(4) = 6 + 0 + 4 = 10")}<br>• الصف 2 × العمود 1: ${M.inline("3(5) + 0(1) + 4(2) = 15 + 0 + 8 = 23")}<br>• الصف 2 × العمود 2: ${M.inline("3(3) + 0(0) + 4(4) = 9 + 0 + 16 = 25")}.`
   },
   {
     id: 44,
     unit: "matrices",
     page: "IMG-2555",
     tags: ["نهائي"],
-    prompt: `احسب ناتج ضرب المصفوفة في عدد: ${M.inline("5 ×")} ${M.mat([[6, 3], [4, 4]])}`,
+    prompt: `احسب ناتج ضرب المصفوفة في عدد: ${M.eq(`<span>5 ×</span> ${M.mat([[6, 3], [4, 4]])}`)}`,
     options: [
       M.mat([[11, 8], [9, 9]]),
       M.mat([[30, 15], [20, 20]]),
@@ -667,14 +667,14 @@ window.QUESTIONS = [
       M.mat([[30, 15], [4, 4]])
     ],
     answer: 1,
-    explanation: "نضرب العدد 5 في كل عنصر داخل المصفوفة: 5×6=30، 5×3=15، 5×4=20، 5×4=20."
+    explanation: `نضرب العدد 5 في كل عنصر داخل المصفوفة: ${M.inline("5×6 = 30")} ، ${M.inline("5×3 = 15")} ، ${M.inline("5×4 = 20")} ، ${M.inline("5×4 = 20")}.`
   },
   {
     id: 45,
     unit: "matrices",
     page: "IMG-2551",
     tags: ["شهري", "نهائي"],
-    prompt: `إذا كانت ${M.inline("A =")} ${M.mat([[2, 8], [-10, 6], [12, 20]])}، فأوجد ${M.inline(M.frac("A", 2))}:`,
+    prompt: `إذا كانت ${M.eq(`<span>A =</span> ${M.mat([[2, 8], [-10, 6], [12, 20]])}`)}، فأوجد ${M.inline(M.frac("A", 2))}:`,
     options: [
       M.mat([[1, 4], [-5, 3], [6, 10]]),
       M.mat([[4, 16], [-20, 12], [24, 40]]),
@@ -682,14 +682,14 @@ window.QUESTIONS = [
       M.mat([[6, 24], [-30, 18], [36, 60]])
     ],
     answer: 0,
-    explanation: "نقسم جميع عناصر المصفوفة على 2: (2÷2=1، 8÷2=4، −10÷2=−5، 6÷2=3، 12÷2=6، 20÷2=10)."
+    explanation: `نقسم جميع عناصر المصفوفة على 2: ${M.inline("2÷2 = 1")} ، ${M.inline("8÷2 = 4")} ، ${M.inline("−10÷2 = −5")} ، ${M.inline("6÷2 = 3")} ، ${M.inline("12÷2 = 6")} ، ${M.inline("20÷2 = 10")}.`
   },
   {
     id: 46,
     unit: "matrices",
     page: "IMG-2552",
     tags: ["شهري"],
-    prompt: `أوجد منقول المصفوفة ${M.inline("A<sup>T</sup>")} حيث ${M.inline("A =")} ${M.mat([[3, 5], [2, 4], [1, 6]])}:`,
+    prompt: `أوجد منقول المصفوفة ${M.inline("A<sup>T</sup>")} حيث ${M.eq(`<span>A =</span> ${M.mat([[3, 5], [2, 4], [1, 6]])}`)}:`,
     options: [
       M.mat([[5, 3], [4, 2], [6, 1]]),
       M.mat([[3, 2, 1], [5, 4, 6]]),
@@ -704,7 +704,7 @@ window.QUESTIONS = [
     unit: "matrices",
     page: "IMG-2552",
     tags: ["شهري"],
-    prompt: `أوجد منقول المصفوفة ${M.inline("D<sup>T</sup>")} حيث ${M.inline("D =")} ${M.mat([[8], [2], [3]])}:`,
+    prompt: `أوجد منقول المصفوفة ${M.inline("D<sup>T</sup>")} حيث ${M.eq(`<span>D =</span> ${M.mat([[8], [2], [3]])}`)}:`,
     options: [
       M.mat([[3], [2], [8]]),
       M.mat([[8, 2, 3]]),
@@ -811,7 +811,7 @@ window.QUESTIONS = [
     unit: "determinants",
     page: "IMG-2559",
     tags: ["مهم"],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("A<sup>−1</sup>")} حيث ${M.inline("A =")} ${M.mat([[2, 1], [4, 3]])}:`,
+    prompt: `أوجد مقلوب المصفوفة ${M.inline("A<sup>−1</sup>")} حيث ${M.eq(`<span>A =</span> ${M.mat([[2, 1], [4, 3]])}`)}:`,
     options: [
       M.mat([[M.frac(3, 2), M.frac(-1, 2)], [-2, 1]]),
       M.mat([[3, -1], [-4, 2]]),
@@ -826,7 +826,7 @@ window.QUESTIONS = [
     unit: "determinants",
     page: "IMG-2560",
     tags: [],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("B<sup>−1</sup>")} حيث ${M.inline("B =")} ${M.mat([[1, 3], [2, 5]])}:`,
+    prompt: `أوجد مقلوب المصفوفة ${M.inline("B<sup>−1</sup>")} حيث ${M.eq(`<span>B =</span> ${M.mat([[1, 3], [2, 5]])}`)}:`,
     options: [
       M.mat([[5, -3], [-2, 1]]),
       M.mat([[-5, 3], [2, -1]]),
@@ -841,7 +841,7 @@ window.QUESTIONS = [
     unit: "determinants",
     page: "IMG-2560",
     tags: [],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("C<sup>−1</sup>")} حيث ${M.inline("C =")} ${M.mat([[2, 3], [1, 2]])}:`,
+    prompt: `أوجد مقلوب المصفوفة ${M.inline("C<sup>−1</sup>")} حيث ${M.eq(`<span>C =</span> ${M.mat([[2, 3], [1, 2]])}`)}:`,
     options: [
       M.mat([[2, -3], [-1, 2]]),
       M.mat([[-2, 3], [1, -2]]),
@@ -958,7 +958,7 @@ window.QUESTIONS = [
       `${M.inline("D = 6")} ، ${M.inline("Dₓ = 3")}`
     ],
     answer: 0,
-    explanation: `${M.inline("D =")} ${M.det([[2, 5], [1, 4]])} ${M.inline("= 8 − 5 = 3")}، و ${M.inline("Dₓ =")} ${M.det([[19, 5], [14, 4]])} ${M.inline("= 76 − 70 = 6")}.`
+    explanation: `${M.eq(`<span>D =</span> ${M.det([[2, 5], [1, 4]])} <span>= 8 − 5 = 3</span>`)}<br>${M.eq(`<span>Dₓ =</span> ${M.det([[19, 5], [14, 4]])} <span>= 76 − 70 = 6</span>`)}.`
   },
   {
     id: 64,
