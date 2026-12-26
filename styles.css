@@ -1138,6 +1138,16 @@ body {
   font-size: 0.94rem;
 }
 
+.review-exp-box {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: var(--primary-soft);
+  border-right: 3.5px solid var(--primary);
+  font-size: 0.93rem;
+  line-height: 1.8;
+}
+
 /* ==================== Formulas & History ==================== */
 .section-head-bar {
   display: flex;
