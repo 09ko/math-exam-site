@@ -703,6 +703,10 @@
         state.quiz.currentIndex += 1;
         renderCurrentQuestion();
       } else {
+        const unanswered = state.quiz.answers.filter((a) => a === null).length;
+        if (state.quiz.mode === "exam" && unanswered > 0 && !confirm(`لديك ${unanswered} سؤالاً لم تُجب عليه بعد. هل تريد تسليم الاختبار الآن؟`)) {
+          return;
+        }
         finishQuiz();
       }
     });
