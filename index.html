@@ -96,8 +96,8 @@
           <div class="config-group">
             <label>نمط الاختبار</label>
             <div class="segmented" id="modeSegment">
-              <button type="button" class="seg-btn active" data-mode="practice">تدريب فوري (بالشرح)</button>
-              <button type="button" class="seg-btn" data-mode="exam">اختبار رسمي (درجة بالنهاية)</button>
+              <button type="button" class="seg-btn active" data-mode="exam">اختبار رسمي (درجة بالنهاية)</button>
+              <button type="button" class="seg-btn" data-mode="practice">اختبار مباشر (تصحيح فوري)</button>
             </div>
           </div>
 
@@ -139,6 +139,7 @@
           </label>
           <div class="start-row">
             <span class="available-badge" id="availableCountBadge">متاح: 74 سؤالاً</span>
+            <button class="btn btn-emerald btn-lg" id="startLiveBtn" title="يصحّح كل سؤال ويعرض شرح الحل فوراً بمجرد اختيار الإجابة">⚡ اختبار مباشر (تصحيح فوري)</button>
             <button class="btn btn-primary btn-lg" id="startCustomBtn">ابدأ الاختبار الآن ←</button>
           </div>
         </div>
@@ -151,6 +152,7 @@
         <div class="quiz-progress-info">
           <span class="quiz-counter" id="quizCounter">سؤال 1 من 20</span>
           <span class="pill" id="quizModePill">تدريب فوري</span>
+          <span class="pill pill-important hidden" id="liveScorePill">✓ 0 صح • ✗ 0 خطأ</span>
           <span class="timer-pill hidden" id="quizTimer">⏱ 30:00</span>
         </div>
         <div class="quiz-top-actions">
