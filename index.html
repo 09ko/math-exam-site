@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اختبار الرياضيات التفاعلي — مطابق لدفتر المحاضرات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0">
+        <div class="brand-logo">∑</div>
+        <div>
+          <h1>اختبار الرياضيات التفاعلي</h1>
+          <p class="brand-sub">شامل لجميع صفحات الدفتر (9 وحدات • 74 سؤالاً)</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-view="home">الاختبارات</button>
+        <button class="nav-btn" data-view="formulas">ملخص القوانين</button>
+        <button class="nav-btn" data-view="history">سجل درجاتي</button>
+      </nav>
+
+      <button class="icon-btn" id="themeToggle" title="تبديل المظهر (ليلي / نهاري)" aria-label="تبديل المظهر">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- ==================== صفحة البداية وإعداد الاختبار ==================== -->
+    <section id="view-home" class="view active">
+      <div class="hero-card">
+        <div class="hero-text">
+          <span class="pill pill-accent">مطابق 100% للصور الـ 44 • مُدقّق رياضياً</span>
+          <h2>اختبر نفسك في كامل منهج الدفتر</h2>
+          <p>
+            يشمل المجموعات، الكسور، الأسس، كثيرات الحدود، المصفوفات، المحددات، مقلوب المصفوفة،
+            المعادلات، قاعدة كرامر، والهندسة المستوية والفراغية — مع تمييز أسئلة <strong>«مهم / شهري / نهائي»</strong>
+            وشرح خطوات الحل لكل سؤال.
+          </p>
+        </div>
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+
+      <h3 class="section-title">ابدأ بسرعة — اختبارات جاهزة</h3>
+      <div class="quick-grid">
+        <button class="quick-card quick-primary" id="quickFinal">
+          <div class="quick-icon">🎯</div>
+          <div class="quick-body">
+            <h4>محاكاة الاختبار النهائي</h4>
+            <p>30 سؤالاً متنوعاً من جميع الوحدات مع مؤقت 30 دقيقة (وضع اختبار رسمي)</p>
+          </div>
+          <span class="quick-arrow">←</span>
+        </button>
+
+        <button class="quick-card quick-warn" id="quickMarked">
+          <div class="quick-icon">⭐</div>
+          <div class="quick-body">
+            <h4>أسئلة «مهم / شهري / نهائي» فقط</h4>
+            <p>التركيز على الدروس والتمارين التي وُضعت عليها علامة الأهمية في الدفتر</p>
+          </div>
+          <span class="quick-arrow">←</span>
+        </button>
+
+        <button class="quick-card quick-emerald" id="quickAll">
+          <div class="quick-icon">📚</div>
+          <div class="quick-body">
+            <h4>تدريب شامل على كل الدفتر (74 سؤالاً)</h4>
+            <p>تصحيح فوري مع شرح خطوات الحل وتنبيهات الأخطاء الشائعة بعد كل سؤال</p>
+          </div>
+          <span class="quick-arrow">←</span>
+        </button>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-header">
+          <div>
+            <h3>صمّم اختبارك المخصص</h3>
+            <p class="muted">اختر الوحدات التي تريد التدرب عليها، ونوع الاختبار، وعدد الأسئلة</p>
+          </div>
+          <div class="builder-actions-inline">
+            <button class="btn btn-ghost btn-sm" id="selectAllUnits">تحديد الكل</button>
+            <button class="btn btn-ghost btn-sm" id="clearAllUnits">إلغاء الكل</button>
+          </div>
+        </div>
+
+        <div class="units-grid" id="unitsSelector"></div>
+
+        <div class="config-bar">
+          <div class="config-group">
+            <label>نمط الاختبار</label>
+            <div class="segmented" id="modeSegment">
+              <button type="button" class="seg-btn active" data-mode="practice">تدريب فوري (بالشرح)</button>
+              <button type="button" class="seg-btn" data-mode="exam">اختبار رسمي (درجة بالنهاية)</button>
+            </div>
+          </div>
+
+          <div class="config-group">
+            <label for="tagFilter">تصفية حسب ملاحظات الدفتر</label>
+            <select id="tagFilter" class="select-input">
+              <option value="all">جميع الأسئلة</option>
+              <option value="marked">أسئلة مهم / شهري / نهائي فقط</option>
+              <option value="نهائي">أسئلة «نهائي» فقط</option>
+              <option value="شهري">أسئلة «شهري» فقط</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label for="countSelect">عدد الأسئلة</label>
+            <select id="countSelect" class="select-input">
+              <option value="10">10 أسئلة</option>
+              <option value="20" selected>20 سؤالاً</option>
+              <option value="30">30 سؤالاً</option>
+              <option value="all">جميع الأسئلة المتاحة</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label for="timerSelect">المؤقت</label>
+            <select id="timerSelect" class="select-input">
+              <option value="0">بدون مؤقت</option>
+              <option value="15">15 دقيقة</option>
+              <option value="30">30 دقيقة</option>
+              <option value="45">45 دقيقة</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="builder-footer">
+          <label class="checkbox-label">
+            <input type="checkbox" id="shuffleCheck" checked />
+            <span>خلط ترتيب الأسئلة والخيارات عشوائياً</span>
+          </label>
+          <div class="start-row">
+            <span class="available-badge" id="availableCountBadge">متاح: 74 سؤالاً</span>
+            <button class="btn btn-primary btn-lg" id="startCustomBtn">ابدأ الاختبار الآن ←</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== واجهة الاختبار النشط ==================== -->
+    <section id="view-quiz" class="view">
+      <div class="quiz-topbar">
+        <div class="quiz-progress-info">
+          <span class="quiz-counter" id="quizCounter">سؤال 1 من 20</span>
+          <span class="pill" id="quizModePill">تدريب فوري</span>
+          <span class="timer-pill hidden" id="quizTimer">⏱ 30:00</span>
+        </div>
+        <div class="quiz-top-actions">
+          <button class="btn btn-ghost btn-sm" id="flagBtn" title="تمييز السؤال للمراجعة">🚩 تمييز</button>
+          <button class="btn btn-danger-outline btn-sm" id="finishEarlyBtn">إنهاء وتسليم</button>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="quizProgressBar"></div>
+      </div>
+
+      <div class="quiz-layout">
+        <div class="question-card">
+          <div class="q-meta" id="qMeta"></div>
+          <div class="q-prompt" id="qPrompt"></div>
+          <div class="options-list" id="optionsList"></div>
+
+          <div class="explanation-box hidden" id="explanationBox">
+            <div class="exp-title" id="expTitle">💡 شرح خطوات الحل</div>
+            <div class="exp-body" id="expBody"></div>
+          </div>
+
+          <div class="q-nav-footer">
+            <button class="btn btn-ghost" id="prevBtn">→ السابق</button>
+            <span class="shortcut-hint">اختصارات لوحة المفاتيح: 1-4 للاختيار • Enter للتالي</span>
+            <button class="btn btn-primary" id="nextBtn">التالي ←</button>
+          </div>
+        </div>
+
+        <aside class="navigator-card">
+          <div class="nav-card-head">
+            <h4>خريطة الأسئلة</h4>
+            <span class="muted" id="answeredCount">0 / 20</span>
+          </div>
+          <div class="q-dots" id="qDots"></div>
+          <div class="dots-legend">
+            <span><i class="dot-swatch current"></i>الحالي</span>
+            <span><i class="dot-swatch answered"></i>مُجاب</span>
+            <span><i class="dot-swatch flagged"></i>مميز</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== شاشة النتائج والمراجعة ==================== -->
+    <section id="view-results" class="view">
+      <div class="results-hero">
+        <div class="score-ring-wrap">
+          <svg class="score-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52" />
+            <circle class="ring-val" id="scoreRingVal" cx="60" cy="60" r="52" stroke-dasharray="326.73" stroke-dashoffset="326.73" />
+          </svg>
+          <div class="score-ring-text">
+            <strong id="resultPercent">0%</strong>
+            <span id="resultGrade">—</span>
+          </div>
+        </div>
+
+        <div class="results-summary">
+          <h2 id="resultHeadline">أحسنت!</h2>
+          <p id="resultSubline" class="muted"></p>
+          <div class="result-kpis" id="resultKpis"></div>
+          <div class="result-actions">
+            <button class="btn btn-warn hidden" id="retryWrongBtn">🔁 إعادة اختبار الأخطاء فقط</button>
+            <button class="btn btn-primary" id="retakeSameBtn">إعادة نفس الاختبار</button>
+            <button class="btn btn-ghost" id="backHomeBtn">العودة للرئيسية</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>تحليل الأداء حسب الوحدة</h3>
+        <div class="unit-breakdown" id="unitBreakdown"></div>
+      </div>
+
+      <div class="card">
+        <div class="review-header">
+          <h3>مراجعة الأسئلة مع الحلول النموذجية</h3>
+          <div class="segmented" id="reviewFilter">
+            <button class="seg-btn active" data-rfilter="all">الكل</button>
+            <button class="seg-btn" data-rfilter="wrong">الخاطئة فقط</button>
+            <button class="seg-btn" data-rfilter="correct">الصحيحة فقط</button>
+          </div>
+        </div>
+        <div class="review-list" id="reviewList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== صفحة ملخص القوانين ==================== -->
+    <section id="view-formulas" class="view">
+      <div class="section-head-bar">
+        <div>
+          <h2>ملخص قوانين وتعريفات الدفتر الكامل</h2>
+          <p class="muted">مرجع سريع للمراجعة قبل الاختبار — مرتب حسب الـ 9 وحدات في الصور</p>
+        </div>
+        <input type="search" id="formulaSearch" class="search-input" placeholder="ابحث عن قانون أو درس (مثلاً: كرامر، مقلوب، أسطوانة)..." />
+      </div>
+      <div class="formulas-grid" id="formulasContainer"></div>
+    </section>
+
+    <!-- ==================== صفحة سجل الدرجات ==================== -->
+    <section id="view-history" class="view">
+      <div class="section-head-bar">
+        <div>
+          <h2>سجل اختباراتك وإتقانك للوحدات</h2>
+          <p class="muted">يُحفظ تلقائياً على جهازك لمتابعة تطور مستواك</p>
+        </div>
+        <button class="btn btn-danger-outline btn-sm" id="clearHistoryBtn">مسح السجل</button>
+      </div>
+      <div class="card" id="masteryCard">
+        <h3>نسبة الإتقان التراكمية لكل وحدة</h3>
+        <div class="unit-breakdown" id="overallMastery"></div>
+      </div>
+      <div class="card">
+        <h3>آخر الاختبارات</h3>
+        <div id="historyList" class="history-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      تم بناء هذا الموقع التفاعلي استناداً إلى صفحات الدفتر الـ 44 — يعمل بالكامل دون اتصال بالإنترنت.
+    </div>
+  </footer>
+
+  <script src="data/math.js"></script>
+  <script src="data/lessons.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
