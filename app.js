@@ -177,6 +177,7 @@
       title: title || "اختبار مخصص",
       questions: prepared,
       answers: new Array(prepared.length).fill(null),
+      revealedExp: new Set(),
       flagged: new Set(),
       currentIndex: 0,
       mode,
@@ -276,13 +277,29 @@
     });
 
     const expBox = $("explanationBox");
-    if (qz.mode === "practice" && userAns !== null) {
-      const ok = userAns === q.correctIndex;
-      expBox.classList.remove("hidden", "is-correct", "is-wrong");
-      expBox.classList.add(ok ? "is-correct" : "is-wrong");
-      $("expTitle").textContent = ok ? "✅ إجابة صحيحة! — شرح الحل:" : "❌ إجابة خاطئة — الشرح الصحيح:";
-      $("expBody").innerHTML = q.explanation;
+    const showExpBtn = $("showExpBtn");
+    const manualReveal = qz.revealedExp.has(idx);
+
+    if (qz.mode === "practice") {
+      showExpBtn.classList.remove("hidden");
+      if (userAns !== null) {
+        const ok = userAns === q.correctIndex;
+        expBox.classList.remove("hidden", "is-correct", "is-wrong");
+        expBox.classList.add(ok ? "is-correct" : "is-wrong");
+        $("expTitle").textContent = ok ? "✅ إجابة صحيحة! — شرح الحل:" : "❌ إجابة خاطئة — الشرح الصحيح:";
+        $("expBody").innerHTML = q.explanation;
+        showExpBtn.classList.add("hidden");
+      } else if (manualReveal) {
+        expBox.classList.remove("hidden", "is-correct", "is-wrong");
+        $("expTitle").textContent = "💡 شرح خطوات الحل:";
+        $("expBody").innerHTML = q.explanation;
+        showExpBtn.textContent = "إخفاء الشرح";
+      } else {
+        expBox.classList.add("hidden");
+        showExpBtn.textContent = "💡 عرض شرح السؤال";
+      }
     } else {
+      showExpBtn.classList.add("hidden");
       expBox.classList.add("hidden");
     }
 
@@ -460,7 +477,7 @@
               <div><strong>إجابتك:</strong> <span style="color:${ok ? "var(--emerald)" : "var(--danger)"}">${userText}</span></div>
               ${!ok ? `<div><strong>الإجابة الصحيحة:</strong> <span style="color:var(--emerald)">${correctText}</span></div>` : ""}
             </div>
-            <div class="muted" style="margin-top:6px;"><strong>الشرح:</strong> ${q.explanation}</div>
+            <div class="review-exp-box"><strong>💡 شرح الحل:</strong><br>${q.explanation}</div>
           </div>
         `;
       })
@@ -688,6 +705,14 @@
       } else {
         finishQuiz();
       }
+    });
+
+    $("showExpBtn").addEventListener("click", () => {
+      if (!state.quiz) return;
+      const i = state.quiz.currentIndex;
+      if (state.quiz.revealedExp.has(i)) state.quiz.revealedExp.delete(i);
+      else state.quiz.revealedExp.add(i);
+      renderCurrentQuestion();
     });
 
     $("flagBtn").addEventListener("click", () => {
