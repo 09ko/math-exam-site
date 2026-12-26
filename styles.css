@@ -280,6 +280,17 @@ body {
   transform: translateY(-1px);
 }
 
+.btn-emerald {
+  background: var(--emerald);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(5, 150, 105, 0.28);
+}
+
+.btn-emerald:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
 .btn-warn {
   background: var(--warn);
   color: #fff;
