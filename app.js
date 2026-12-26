@@ -7,7 +7,7 @@
 
   const state = {
     selectedUnits: new Set(window.UNITS.map((u) => u.id)),
-    mode: "practice",
+    mode: "exam",
     quiz: null, // { questions, answers, flagged, currentIndex, mode, startedAt, durationSec, timerId, lastConfig }
     reviewFilter: "all"
   };
@@ -148,6 +148,7 @@
     const pool = getFilteredPool(state.selectedUnits, $("tagFilter").value);
     $("availableCountBadge").textContent = `متاح: ${pool.length} سؤالاً`;
     $("startCustomBtn").disabled = pool.length === 0;
+    $("startLiveBtn").disabled = pool.length === 0;
   }
 
   // ==================== Quiz Lifecycle ====================
@@ -186,8 +187,9 @@
       lastConfig: { pool, count, mode, durationMin, doShuffle, title }
     };
 
-    $("quizModePill").textContent = mode === "practice" ? "وضع التدريب الفوري" : "وضع الاختبار الرسمي";
+    $("quizModePill").textContent = mode === "practice" ? "⚡ اختبار مباشر (تصحيح فوري)" : "وضع الاختبار الرسمي";
     $("quizModePill").className = mode === "practice" ? "pill pill-important" : "pill pill-accent";
+    $("liveScorePill").classList.toggle("hidden", mode !== "practice");
 
     const timerEl = $("quizTimer");
     if (durationSec > 0) {
@@ -223,6 +225,18 @@
     $("quizCounter").textContent = `سؤال ${idx + 1} من ${total}`;
     $("answeredCount").textContent = `${answeredTotal} / ${total}`;
     $("quizProgressBar").style.width = `${((idx + 1) / total) * 100}%`;
+
+    if (qz.mode === "practice") {
+      let liveCorrect = 0;
+      let liveWrong = 0;
+      qz.questions.forEach((item, i) => {
+        if (qz.answers[i] !== null) {
+          if (qz.answers[i] === item.correctIndex) liveCorrect++;
+          else liveWrong++;
+        }
+      });
+      $("liveScorePill").textContent = `✓ ${liveCorrect} صح • ✗ ${liveWrong} خطأ`;
+    }
 
     const isFlagged = qz.flagged.has(idx);
     $("flagBtn").textContent = isFlagged ? "🚩 مُميَّز" : "🚩 تمييز";
@@ -632,6 +646,18 @@
         durationMin: 0,
         doShuffle: false,
         title: "التدريب الشامل على جميع صفحات الدفتر"
+      });
+    });
+
+    $("startLiveBtn").addEventListener("click", () => {
+      const pool = getFilteredPool(state.selectedUnits, $("tagFilter").value);
+      startQuiz({
+        pool,
+        count: $("countSelect").value,
+        mode: "practice",
+        durationMin: $("timerSelect").value,
+        doShuffle: $("shuffleCheck").checked,
+        title: `اختبار مباشر (${state.selectedUnits.size} وحدات)`
       });
     });
 
