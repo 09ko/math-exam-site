@@ -288,7 +288,7 @@ window.QUESTIONS = [
       "9 و 6"
     ],
     answer: 1,
-    explanation: `${M.inline("3<sup>2</sup> = 3 × 3 = 9")}، و ${M.inline("2<sup>3</sup> = 2 × 2 × 2 = 8")}.`
+    explanation: `<strong>القاعدة:</strong> ${M.inline("x<sup>n</sup>")} تعني ضرب العدد ${M.inline("x")} في نفسه ${M.inline("n")} مرة.<br>• ${M.inline("3<sup>2</sup> = 3 × 3 = 9")}<br>• ${M.inline("2<sup>3</sup> = 2 × 2 × 2 = 8")}<br>إذن الناتجان هما <strong>9 و 8</strong>.`
   },
   {
     id: 20,
@@ -333,7 +333,7 @@ window.QUESTIONS = [
       M.inline("−25")
     ],
     answer: 2,
-    explanation: `${M.inline("−5<sup>3</sup> = −(5 × 5 × 5) = −125")}.`
+    explanation: `<strong>القاعدة:</strong> لا توجد أقواس، إذن الإشارة السالبة خارج التكعيب.<br>الخطوة 1: نحسب ${M.inline("5<sup>3</sup> = 5 × 5 × 5 = 125")}.<br>الخطوة 2: نضع الإشارة السالبة أمام الناتج فيصبح <strong>${M.inline("−125")}</strong>.`
   },
   {
     id: 23,
@@ -363,7 +363,7 @@ window.QUESTIONS = [
       M.inline("16")
     ],
     answer: 2,
-    explanation: `${M.inline(`4<sup>−2</sup> = ${M.frac(1, "4<sup>2</sup>")} = ${M.frac(1, "4×4")} = ${M.frac(1, 16)}`)}.`
+    explanation: `<strong>قانون الأس السالب:</strong> ${M.inline(`x<sup>−n</sup> = ${M.frac(1, "x<sup>n</sup>")}`)}.<br>الخطوة 1: نحوّل الأس السالب إلى كسر: ${M.inline(`4<sup>−2</sup> = ${M.frac(1, "4<sup>2</sup>")}`)}.<br>الخطوة 2: نحسب المقام ${M.inline("4 × 4 = 16")}، فالناتج <strong>${M.inline(M.frac(1, 16))}</strong>.`
   },
   {
     id: 25,
@@ -455,7 +455,7 @@ window.QUESTIONS = [
       M.inline("3x<sup>3</sup> − 20")
     ],
     answer: 2,
-    explanation: `${M.inline("(6 − 9)x<sup>3</sup> + (−7 − 13) = −3x<sup>3</sup> − 20")}.`
+    explanation: `<strong>القاعدة:</strong> نجمع معاملات الحدود المتشابهة (نفس الأس) مع مراعاة الإشارات.<br>• معامل ${M.inline("x<sup>3</sup>")}: ${M.inline("6 + (−9) = −3")}<br>• الحد الثابت: ${M.inline("−7 + (−13) = −20")}<br>إذن الناتج: <strong>${M.inline("−3x<sup>3</sup> − 20")}</strong>.`
   },
   {
     id: 31,
@@ -530,7 +530,7 @@ window.QUESTIONS = [
       M.inline("22")
     ],
     answer: 0,
-    explanation: `${M.inline("2(2)<sup>3</sup> + 3(2)<sup>2</sup> − 10 = 2(8) + 3(4) − 10 = 16 + 12 − 10 = 18")}.`
+    explanation: `<strong>الخطوات (بالتعويض عن ${M.inline("x = 2")}):</strong><br>1) ${M.inline("2(2)<sup>3</sup> + 3(2)<sup>2</sup> − 10")}<br>2) نحسب الأسس أولاً: ${M.inline("2(8) + 3(4) − 10")}<br>3) نضرب ثم نجمع ونطرح: ${M.inline("16 + 12 − 10 = 18")}.`
   },
   {
     id: 36,
@@ -545,7 +545,7 @@ window.QUESTIONS = [
       M.inline("54")
     ],
     answer: 2,
-    explanation: `${M.inline("2(3)<sup>3</sup> + 3(3)<sup>2</sup> − 10 = 2(27) + 3(9) − 10 = 54 + 27 − 10 = 71")}.`
+    explanation: `<strong>الخطوات (بالتعويض عن ${M.inline("x = 3")}):</strong><br>1) ${M.inline("2(3)<sup>3</sup> + 3(3)<sup>2</sup> − 10")}<br>2) نحسب الأسس أولاً: ${M.inline("2(27) + 3(9) − 10")}<br>3) نضرب ثم نجمع ونطرح: ${M.inline("54 + 27 − 10 = 71")}.`
   },
 
   // ==================== الوحدة 5: المصفوفات ====================
@@ -744,7 +744,7 @@ window.QUESTIONS = [
       M.inline("15")
     ],
     answer: 0,
-    explanation: `القطر الرئيسي ناقص الثانوي: ${M.inline("(3×5) − (4×2) = 15 − 8 = 7")}.`
+    explanation: `<strong>قانون المحدد 2×2:</strong> حاصل ضرب القطر الرئيسي − حاصل ضرب القطر الثانوي.<br>• القطر الرئيسي: ${M.inline("3 × 5 = 15")}<br>• القطر الثانوي: ${M.inline("4 × 2 = 8")}<br>• الناتج: ${M.inline("15 − 8 = 7")}.`
   },
   {
     id: 50,
@@ -759,7 +759,7 @@ window.QUESTIONS = [
       M.inline("−54")
     ],
     answer: 1,
-    explanation: `${M.inline("(8×3) − (−10 × −3) = 24 − 30 = −6")}.`
+    explanation: `<strong>قانون المحدد 2×2:</strong> القطر الرئيسي − القطر الثانوي.<br>• القطر الرئيسي: ${M.inline("8 × 3 = 24")}<br>• القطر الثانوي: ${M.inline("(−10) × (−3) = +30")}<br>• الناتج: ${M.inline("24 − 30 = −6")}.`
   },
   {
     id: 51,
@@ -866,7 +866,7 @@ window.QUESTIONS = [
       M.inline(`x = ${M.frac(13, 3)}`)
     ],
     answer: 0,
-    explanation: `${M.inline("3x = 8 − 5 ⇒ 3x = 3 ⇒ x = 3 ÷ 3 = 1")}.`
+    explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("+5")} للطرف الآخر بعكس الإشارة: ${M.inline("3x = 8 − 5")}<br>2) نبسط: ${M.inline("3x = 3")}<br>3) نقسم الطرفين على 3: ${M.inline(`x = ${M.frac(3, 3)} = 1`)}.`
   },
   {
     id: 58,
@@ -881,7 +881,7 @@ window.QUESTIONS = [
       M.inline("x = −3")
     ],
     answer: 1,
-    explanation: `${M.inline("6x = 16 + 2 ⇒ 6x = 18 ⇒ x = 18 ÷ 6 = 3")}.`
+    explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("−2")} للطرف الآخر فتصبح موجبة: ${M.inline("6x = 16 + 2")}<br>2) نبسط: ${M.inline("6x = 18")}<br>3) نقسم الطرفين على 6: ${M.inline(`x = ${M.frac(18, 6)} = 3`)}.`
   },
   {
     id: 59,
@@ -911,7 +911,7 @@ window.QUESTIONS = [
       M.inline("x = 8")
     ],
     answer: 1,
-    explanation: `${M.inline("2x = 16 + 4 ⇒ 2x = 20 ⇒ x = 20 ÷ 2 = 10")}.`
+    explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("−4")} للطرف الآخر بعكس الإشارة: ${M.inline("2x = 16 + 4")}<br>2) نبسط: ${M.inline("2x = 20")}<br>3) نقسم على معامل ${M.inline("x")} (وهو 2): ${M.inline(`x = ${M.frac(20, 2)} = 10`)}.`
   },
   {
     id: 61,
@@ -1020,7 +1020,7 @@ window.QUESTIONS = [
       "المساحة = 8 ، المحيط = 16"
     ],
     answer: 0,
-    explanation: "المساحة = الطول × العرض = 6 × 2 = 12. والمحيط = 2 × (6 + 2) = 2 × 8 = 16."
+    explanation: `<strong>القوانين:</strong><br>• مساحة المستطيل = الطول × العرض = ${M.inline("6 × 2 = 12")}<br>• محيط المستطيل = 2 × (الطول + العرض) = ${M.inline("2 × (6 + 2) = 2 × 8 = 16")}.`
   },
   {
     id: 68,
@@ -1035,7 +1035,7 @@ window.QUESTIONS = [
       "المساحة = 25 ، المحيط = 10"
     ],
     answer: 1,
-    explanation: "مساحة المربع = الضلع × نفسه = 5 × 5 = 25. ومحيط المربع = الضلع × 4 = 5 × 4 = 20."
+    explanation: `<strong>القوانين:</strong><br>• مساحة المربع = طول الضلع × نفسه = ${M.inline("5 × 5 = 25")}<br>• محيط المربع = طول الضلع × 4 = ${M.inline("5 × 4 = 20")}.`
   },
   {
     id: 69,
@@ -1050,7 +1050,7 @@ window.QUESTIONS = [
       "28 سم²"
     ],
     answer: 2,
-    explanation: `مساحة المثلث = ${M.inline(M.frac(1, 2))} × القاعدة × الارتفاع = ${M.inline(M.frac(1, 2))} × 6 × 8 = 24 سم².`
+    explanation: `<strong>القانون:</strong> مساحة المثلث = ${M.inline(M.frac(1, 2))} × القاعدة × الارتفاع.<br>بالتعويض: ${M.inline(`${M.frac(1, 2)} × 6 × 8 = 3 × 8 = 24`)} سم².`
   },
   {
     id: 70,
@@ -1065,7 +1065,7 @@ window.QUESTIONS = [
       "158 سم"
     ],
     answer: 1,
-    explanation: "محيط المثلث = مجموع أطوال أضلاعه = 61 + 42 + 57 = 160 سم."
+    explanation: `<strong>القانون:</strong> محيط المثلث = مجموع أطوال أضلاعه الثلاثة.<br>بالتعويض: ${M.inline("61 + 42 + 57 = 160")} سم.`
   },
   {
     id: 71,
