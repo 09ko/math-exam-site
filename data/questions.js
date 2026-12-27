@@ -1,4 +1,4 @@
-// بنك الأسئلة الكامل: 74 سؤالاً مطابقة لجميع صفحات الدفتر الـ 44 ومحقّقة رياضياً 100%
+// بنك الأسئلة الكامل: 68 سؤالاً مطابقة للمنهج المقرر بعد استبعاد المواضيع الأربعة المحذوفة ومحقّقة رياضياً 100%
 window.QUESTIONS = [
   // ==================== الوحدة 1: المجموعات ====================
   {
@@ -490,36 +490,6 @@ window.QUESTIONS = [
   {
     id: 33,
     unit: "polynomials",
-    page: "IMG-2545",
-    tags: [],
-    prompt: `اختصر ناتج الضرب: ${M.inline("(3x<sup>5</sup> + 8)(4x + 2)")}`,
-    options: [
-      M.inline("12x<sup>6</sup> + 6x<sup>5</sup> + 32x + 16"),
-      M.inline("12x<sup>5</sup> + 6x<sup>5</sup> + 32x + 16"),
-      M.inline("7x<sup>6</sup> + 5x<sup>5</sup> + 12x + 10"),
-      M.inline("12x<sup>6</sup> + 38x + 16")
-    ],
-    answer: 0,
-    explanation: `نوزع كل حد في القوس الأول على الثاني: ${M.inline("3x<sup>5</sup>(4x) + 3x<sup>5</sup>(2) + 8(4x) + 8(2) = 12x<sup>6</sup> + 6x<sup>5</sup> + 32x + 16")}.`
-  },
-  {
-    id: 34,
-    unit: "polynomials",
-    page: "IMG-2545",
-    tags: [],
-    prompt: `أوجد ناتج الضرب في أبسط صورة: ${M.inline("(6x + 4)(3x + 1)")}`,
-    options: [
-      M.inline("18x<sup>2</sup> + 4"),
-      M.inline("18x<sup>2</sup> + 18x + 4"),
-      M.inline("18x<sup>2</sup> + 12x + 4"),
-      M.inline("9x<sup>2</sup> + 18x + 5")
-    ],
-    answer: 1,
-    explanation: `بالتوزيع: ${M.inline("18x<sup>2</sup> + 6x + 12x + 4")}، ثم نجمع الحدين المتشابهين ${M.inline("6x + 12x = 18x")} ليصبح ${M.inline("18x<sup>2</sup> + 18x + 4")}.`
-  },
-  {
-    id: 35,
-    unit: "polynomials",
     page: "IMG-2546",
     tags: [],
     prompt: `احسب قيمة كثيرة الحدود ${M.inline("2x<sup>3</sup> + 3x<sup>2</sup> − 10")} عندما ${M.inline("x = 2")}:`,
@@ -533,7 +503,7 @@ window.QUESTIONS = [
     explanation: `<strong>الخطوات (بالتعويض عن ${M.inline("x = 2")}):</strong><br>1) ${M.inline("2(2)<sup>3</sup> + 3(2)<sup>2</sup> − 10")}<br>2) نحسب الأسس أولاً: ${M.inline("2(8) + 3(4) − 10")}<br>3) نضرب ثم نجمع ونطرح: ${M.inline("16 + 12 − 10 = 18")}.`
   },
   {
-    id: 36,
+    id: 34,
     unit: "polynomials",
     page: "IMG-2546",
     tags: [],
@@ -550,7 +520,7 @@ window.QUESTIONS = [
 
   // ==================== الوحدة 5: المصفوفات ====================
   {
-    id: 37,
+    id: 35,
     unit: "matrices",
     page: "IMG-2547",
     tags: ["مهم"],
@@ -565,7 +535,7 @@ window.QUESTIONS = [
     explanation: "رتبة المصفوفة = عدد الصفوف × عدد الأعمدة. لدينا صفّان و 3 أعمدة، إذن الرتبة 2 × 3."
   },
   {
-    id: 38,
+    id: 36,
     unit: "matrices",
     page: "IMG-2547",
     tags: ["مهم"],
@@ -580,7 +550,7 @@ window.QUESTIONS = [
     explanation: "تتكون المصفوفة من 3 صفوف وعمودين، إذن رتبتها 3 × 2."
   },
   {
-    id: 39,
+    id: 37,
     unit: "matrices",
     page: "IMG-2548",
     tags: ["مهم"],
@@ -595,7 +565,7 @@ window.QUESTIONS = [
     explanation: "تتكون من 3 صفوف وعمود واحد، إذن رتبتها 3 × 1."
   },
   {
-    id: 40,
+    id: 38,
     unit: "matrices",
     page: "IMG-2549",
     tags: ["نهائي"],
@@ -610,7 +580,7 @@ window.QUESTIONS = [
     explanation: `نجمع كل عنصر مع نظيره:<br>• الصف الأول: ${M.inline("2+3 = 5")} ، ${M.inline("−8+(−2) = −10")} ، ${M.inline("4+7 = 11")}<br>• الصف الثاني: ${M.inline("1+(−9) = −8")} ، ${M.inline("0+(−4) = −4")} ، ${M.inline("−5+5 = 0")}.`
   },
   {
-    id: 41,
+    id: 39,
     unit: "matrices",
     page: "IMG-2549",
     tags: ["شهري"],
@@ -625,7 +595,7 @@ window.QUESTIONS = [
     explanation: `نعكس إشارات ${M.inline("B")} ثم نجمع مع ${M.inline("A")}:<br>• الصف الأول: ${M.inline("2−3 = −1")} ، ${M.inline("−8+2 = −6")} ، ${M.inline("4−7 = −3")}<br>• الصف الثاني: ${M.inline("1+9 = 10")} ، ${M.inline("0+4 = 4")} ، ${M.inline("−5−5 = −10")}.`
   },
   {
-    id: 42,
+    id: 40,
     unit: "matrices",
     page: "IMG-2554",
     tags: [],
@@ -640,22 +610,22 @@ window.QUESTIONS = [
     explanation: `• في الجمع: ${M.inline("8+2 = 10")} ، ${M.inline("−2+(−12) = −14")} ، ${M.inline("−5+(−10) = −15")} ، ${M.inline("4+6 = 10")}.<br>• في الطرح: ${M.inline("8−2 = 6")} ، ${M.inline("−2−(−12) = 10")} ، ${M.inline("−5−(−10) = 5")} ، ${M.inline("4−6 = −2")}.`
   },
   {
-    id: 43,
+    id: 41,
     unit: "matrices",
-    page: "IMG-2550",
-    tags: ["مهم"],
-    prompt: `احسب حاصل ضرب المصفوفتين ${M.inline("A × B")} حيث ${M.eq(`<span>A =</span> ${M.mat([[2, 8, 1], [3, 0, 4]])}`)} و ${M.eq(`<span>B =</span> ${M.mat([[5, 3], [1, 0], [2, 4]])}`)}:`,
+    page: "IMG-2551",
+    tags: ["شهري", "نهائي"],
+    prompt: `إذا كانت ${M.eq(`<span>A =</span> ${M.mat([[2, 8], [-10, 6], [12, 20]])}`)}، فأوجد ${M.inline("3A")}:`,
     options: [
-      M.mat([[20, 10], [23, 25]]),
-      M.mat([[20, 10], [13, 25]]),
-      M.mat([[10, 20], [25, 23]]),
-      M.mat([[18, 10], [23, 16]])
+      M.mat([[6, 24], [-30, 18], [36, 60]]),
+      M.mat([[5, 11], [-7, 9], [15, 23]]),
+      M.mat([[6, 24], [30, 18], [36, 60]]),
+      M.mat([[1, 4], [-5, 3], [6, 10]])
     ],
     answer: 0,
-    explanation: `• الصف 1 × العمود 1: ${M.inline("2(5) + 8(1) + 1(2) = 10 + 8 + 2 = 20")}<br>• الصف 1 × العمود 2: ${M.inline("2(3) + 8(0) + 1(4) = 6 + 0 + 4 = 10")}<br>• الصف 2 × العمود 1: ${M.inline("3(5) + 0(1) + 4(2) = 15 + 0 + 8 = 23")}<br>• الصف 2 × العمود 2: ${M.inline("3(3) + 0(0) + 4(4) = 9 + 0 + 16 = 25")}.`
+    explanation: `نضرب العدد 3 في جميع عناصر المصفوفة:<br>• الصف 1: ${M.inline("3×2 = 6")} ، ${M.inline("3×8 = 24")}<br>• الصف 2: ${M.inline("3×(−10) = −30")} ، ${M.inline("3×6 = 18")}<br>• الصف 3: ${M.inline("3×12 = 36")} ، ${M.inline("3×20 = 60")}.`
   },
   {
-    id: 44,
+    id: 42,
     unit: "matrices",
     page: "IMG-2555",
     tags: ["نهائي"],
@@ -670,7 +640,7 @@ window.QUESTIONS = [
     explanation: `نضرب العدد 5 في كل عنصر داخل المصفوفة: ${M.inline("5×6 = 30")} ، ${M.inline("5×3 = 15")} ، ${M.inline("5×4 = 20")} ، ${M.inline("5×4 = 20")}.`
   },
   {
-    id: 45,
+    id: 43,
     unit: "matrices",
     page: "IMG-2551",
     tags: ["شهري", "نهائي"],
@@ -685,7 +655,7 @@ window.QUESTIONS = [
     explanation: `نقسم جميع عناصر المصفوفة على 2: ${M.inline("2÷2 = 1")} ، ${M.inline("8÷2 = 4")} ، ${M.inline("−10÷2 = −5")} ، ${M.inline("6÷2 = 3")} ، ${M.inline("12÷2 = 6")} ، ${M.inline("20÷2 = 10")}.`
   },
   {
-    id: 46,
+    id: 44,
     unit: "matrices",
     page: "IMG-2552",
     tags: ["شهري"],
@@ -700,7 +670,7 @@ window.QUESTIONS = [
     explanation: "لإيجاد المنقول نجعل الصفوف أعمدة (أو الأعمدة صفوفاً)، فتتحول المصفوفة من 3×2 إلى 2×3."
   },
   {
-    id: 47,
+    id: 45,
     unit: "matrices",
     page: "IMG-2552",
     tags: ["شهري"],
@@ -715,7 +685,7 @@ window.QUESTIONS = [
     explanation: `منقول المصفوفة العمودية (3×1) هو مصفوفة صف (1×3) لها نفس العناصر بالترتيب: ${M.mat([[8, 2, 3]])}.`
   },
   {
-    id: 48,
+    id: 46,
     unit: "matrices",
     page: "IMG-2553",
     tags: ["شهري", "نهائي"],
@@ -730,9 +700,9 @@ window.QUESTIONS = [
     explanation: "مصفوفة الوحدة هي مصفوفة مربعة جميع عناصرها أصفار عدا عناصر القطر الرئيسي تساوي 1."
   },
 
-  // ==================== الوحدة 6: المحددات ومقلوب المصفوفة ====================
+  // ==================== الوحدة 6: المحددات (2×2 و 3×3) ====================
   {
-    id: 49,
+    id: 47,
     unit: "determinants",
     page: "IMG-2556",
     tags: ["مهم"],
@@ -747,7 +717,7 @@ window.QUESTIONS = [
     explanation: `<strong>قانون المحدد 2×2:</strong> حاصل ضرب القطر الرئيسي − حاصل ضرب القطر الثانوي.<br>• القطر الرئيسي: ${M.inline("3 × 5 = 15")}<br>• القطر الثانوي: ${M.inline("4 × 2 = 8")}<br>• الناتج: ${M.inline("15 − 8 = 7")}.`
   },
   {
-    id: 50,
+    id: 48,
     unit: "determinants",
     page: "IMG-2556",
     tags: ["مهم"],
@@ -762,7 +732,7 @@ window.QUESTIONS = [
     explanation: `<strong>قانون المحدد 2×2:</strong> القطر الرئيسي − القطر الثانوي.<br>• القطر الرئيسي: ${M.inline("8 × 3 = 24")}<br>• القطر الثانوي: ${M.inline("(−10) × (−3) = +30")}<br>• الناتج: ${M.inline("24 − 30 = −6")}.`
   },
   {
-    id: 51,
+    id: 49,
     unit: "determinants",
     page: "IMG-2556",
     tags: ["مهم"],
@@ -777,7 +747,7 @@ window.QUESTIONS = [
     explanation: `${M.inline("(−4×6) − (3×5) = −24 − 15 = −39")}. <em>(تنبيه من الدفتر: عُوّض في الدفتر عن 5 بـ −5 سهواً فكان الناتج −9، أما للمحدد المكتوب فالصحيح −39)</em>.`
   },
   {
-    id: 52,
+    id: 50,
     unit: "determinants",
     page: "IMG-2557",
     tags: ["مهم"],
@@ -792,7 +762,7 @@ window.QUESTIONS = [
     explanation: `مجموع الأقطار الرئيسية: ${M.inline("0 + 30 + 4 = 34")}. مجموع الأقطار الثانوية: ${M.inline("0 + 9 + 10 = 19")}. الناتج: ${M.inline("34 − 19 = 15")}.`
   },
   {
-    id: 53,
+    id: 51,
     unit: "determinants",
     page: "IMG-2557",
     tags: ["مهم"],
@@ -806,55 +776,10 @@ window.QUESTIONS = [
     answer: 2,
     explanation: `الأقطار الرئيسية: ${M.inline("(7×3×4) + (1×0×0) + (5×2×4) = 84 + 0 + 40 = 124")}. الأقطار الثانوية: ${M.inline("0 + 0 + 8 = 8")}. الناتج: ${M.inline("124 − 8 = 116")}.`
   },
-  {
-    id: 54,
-    unit: "determinants",
-    page: "IMG-2559",
-    tags: ["مهم"],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("A<sup>−1</sup>")} حيث ${M.eq(`<span>A =</span> ${M.mat([[2, 1], [4, 3]])}`)}:`,
-    options: [
-      M.mat([[M.frac(3, 2), M.frac(-1, 2)], [-2, 1]]),
-      M.mat([[3, -1], [-4, 2]]),
-      M.mat([[M.frac(2, 2), M.frac(-1, 2)], [-2, M.frac(3, 2)]]),
-      M.mat([[M.frac(3, 2), M.frac(1, 2)], [2, 1]])
-    ],
-    answer: 0,
-    explanation: `المحدد = ${M.inline("(2×3)−(4×1) = 2")}. نقلب القطر الرئيسي ونعكس إشارات الثانوي ثم نقسم على 2: ${M.mat([[M.frac(3, 2), M.frac(-1, 2)], [-2, 1]])}.`
-  },
-  {
-    id: 55,
-    unit: "determinants",
-    page: "IMG-2560",
-    tags: [],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("B<sup>−1</sup>")} حيث ${M.eq(`<span>B =</span> ${M.mat([[1, 3], [2, 5]])}`)}:`,
-    options: [
-      M.mat([[5, -3], [-2, 1]]),
-      M.mat([[-5, 3], [2, -1]]),
-      M.mat([[-1, 3], [2, -5]]),
-      M.mat([[5, 3], [2, 1]])
-    ],
-    answer: 1,
-    explanation: `المحدد = ${M.inline("(1×5)−(2×3) = −1")}. بعد قلب القطر الرئيسي وتغيير إشارات الثانوي والقسمة على −1 نحصل على ${M.mat([[-5, 3], [2, -1]])}.`
-  },
-  {
-    id: 56,
-    unit: "determinants",
-    page: "IMG-2560",
-    tags: [],
-    prompt: `أوجد مقلوب المصفوفة ${M.inline("C<sup>−1</sup>")} حيث ${M.eq(`<span>C =</span> ${M.mat([[2, 3], [1, 2]])}`)}:`,
-    options: [
-      M.mat([[2, -3], [-1, 2]]),
-      M.mat([[-2, 3], [1, -2]]),
-      M.mat([[2, 3], [1, 2]]),
-      M.mat([[1, -3], [-2, 2]])
-    ],
-    answer: 0,
-    explanation: `المحدد = ${M.inline("(2×2)−(1×3) = 1")}. نقلب القطر الرئيسي ونعكس إشارات الثانوي ونقسم على 1 فيبقى ${M.mat([[2, -3], [-1, 2]])}.`
-  },
 
-  // ==================== الوحدة 7: المعادلات ====================
+  // ==================== الوحدة 7: معادلات الدرجة الأولى ====================
   {
-    id: 57,
+    id: 52,
     unit: "equations",
     page: "IMG-2561",
     tags: [],
@@ -869,7 +794,7 @@ window.QUESTIONS = [
     explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("+5")} للطرف الآخر بعكس الإشارة: ${M.inline("3x = 8 − 5")}<br>2) نبسط: ${M.inline("3x = 3")}<br>3) نقسم الطرفين على 3: ${M.inline(`x = ${M.frac(3, 3)} = 1`)}.`
   },
   {
-    id: 58,
+    id: 53,
     unit: "equations",
     page: "IMG-2561",
     tags: [],
@@ -884,7 +809,7 @@ window.QUESTIONS = [
     explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("−2")} للطرف الآخر فتصبح موجبة: ${M.inline("6x = 16 + 2")}<br>2) نبسط: ${M.inline("6x = 18")}<br>3) نقسم الطرفين على 6: ${M.inline(`x = ${M.frac(18, 6)} = 3`)}.`
   },
   {
-    id: 59,
+    id: 54,
     unit: "equations",
     page: "IMG-2561",
     tags: ["مهم"],
@@ -896,10 +821,25 @@ window.QUESTIONS = [
       M.inline("x = 4")
     ],
     answer: 2,
-    explanation: `نجمع حدود x في طرف والأعداد في الطرف الآخر: ${M.inline("4x − 2x = 21 + 3 ⇒ 2x = 24 ⇒ x = 12")}.`
+    explanation: `نجمع حدود ${M.inline("x")} في طرف والأعداد في الطرف الآخر:<br>1) ${M.inline("4x − 2x = 21 + 3")}<br>2) ${M.inline("2x = 24")}<br>3) ${M.inline(`x = ${M.frac(24, 2)} = 12`)}.`
   },
   {
-    id: 60,
+    id: 55,
+    unit: "equations",
+    page: "IMG-2563",
+    tags: [],
+    prompt: `حل المعادلة: ${M.inline("x − 5 = 7")}`,
+    options: [
+      M.inline("x = 2"),
+      M.inline("x = 12"),
+      M.inline("x = −12"),
+      M.inline("x = −2")
+    ],
+    answer: 1,
+    explanation: `<strong>الخطوات:</strong><br>ننقل ${M.inline("−5")} للطرف الآخر بعكس الإشارة:<br>${M.inline("x = 7 + 5 = 12")}.`
+  },
+  {
+    id: 56,
     unit: "equations",
     page: "IMG-2563",
     tags: [],
@@ -913,40 +853,10 @@ window.QUESTIONS = [
     answer: 1,
     explanation: `<strong>الخطوات:</strong><br>1) ننقل ${M.inline("−4")} للطرف الآخر بعكس الإشارة: ${M.inline("2x = 16 + 4")}<br>2) نبسط: ${M.inline("2x = 20")}<br>3) نقسم على معامل ${M.inline("x")} (وهو 2): ${M.inline(`x = ${M.frac(20, 2)} = 10`)}.`
   },
-  {
-    id: 61,
-    unit: "equations",
-    page: "IMG-2562",
-    tags: ["شهري"],
-    prompt: `باستخدام المميز والقانون العام، أوجد قيمة المميز ${M.inline("Δ")} وحلول المعادلة ${M.inline("x<sup>2</sup> + 7x + 12 = 0")}:`,
-    options: [
-      `${M.inline("Δ = 1")} ، والحلان ${M.inline("(−3, −4)")}`,
-      `${M.inline("Δ = 1")} ، والحلان ${M.inline("(3, 4)")}`,
-      `${M.inline("Δ = 97")} ، والحلان ${M.inline("(−3, −4)")}`,
-      `${M.inline("Δ = 4")} ، والحلان ${M.inline("(−2, −6)")}`
-    ],
-    answer: 0,
-    explanation: `${M.inline("Δ = 7<sup>2</sup> − 4(1)(12) = 49 − 48 = 1")}. ثم ${M.inline(`x = ${M.frac("−7 ± 1", 2)}`)} فيكون ${M.inline("x₁ = −3")} و ${M.inline("x₂ = −4")}.`
-  },
-  {
-    id: 62,
-    unit: "equations",
-    page: "IMG-2564",
-    tags: ["شهري"],
-    prompt: `حل المعادلة التربيعية ${M.inline("x<sup>2</sup> + 8x + 15 = 0")} باستخدام القانون العام:`,
-    options: [
-      M.inline("(3, 5)"),
-      M.inline("(−3, −5)"),
-      M.inline("(−2, −6)"),
-      M.inline("(−3, 5)")
-    ],
-    answer: 1,
-    explanation: `${M.inline("Δ = 8<sup>2</sup> − 4(1)(15) = 64 − 60 = 4")}. ثم ${M.inline(`x = ${M.frac("−8 ± √4", 2)} = ${M.frac("−8 ± 2", 2)}`)}، إذن ${M.inline("x₁ = −3")} و ${M.inline("x₂ = −5")}.`
-  },
 
   // ==================== الوحدة 8: قاعدة كرامر ====================
   {
-    id: 63,
+    id: 57,
     unit: "cramer",
     page: "IMG-2565",
     tags: ["نهائي", "6 درجات"],
@@ -961,7 +871,7 @@ window.QUESTIONS = [
     explanation: `${M.eq(`<span>D =</span> ${M.det([[2, 5], [1, 4]])} <span>= 8 − 5 = 3</span>`)}<br>${M.eq(`<span>Dₓ =</span> ${M.det([[19, 5], [14, 4]])} <span>= 76 − 70 = 6</span>`)}.`
   },
   {
-    id: 64,
+    id: 58,
     unit: "cramer",
     page: "IMG-2566",
     tags: ["نهائي", "6 درجات"],
@@ -976,7 +886,7 @@ window.QUESTIONS = [
     explanation: `${M.inline("D = 3")}، ${M.inline("Dₓ = 6")}، ${M.inline("Dᵧ = 28 − 19 = 9")}. إذن ${M.inline(`x = ${M.frac(6, 3)} = 2`)} و ${M.inline(`y = ${M.frac(9, 3)} = 3`)}.`
   },
   {
-    id: 65,
+    id: 59,
     unit: "cramer",
     page: "IMG-2567",
     tags: ["نهائي"],
@@ -991,7 +901,7 @@ window.QUESTIONS = [
     explanation: `${M.inline("Δ = 6 − 1 = 5")}، ${M.inline("Δₓ = 24 − 9 = 15")}، ${M.inline("Δᵧ = 18 − 8 = 10")}. إذن ${M.inline("x = 15 ÷ 5 = 3")} و ${M.inline("y = 10 ÷ 5 = 2")}.`
   },
   {
-    id: 66,
+    id: 60,
     unit: "cramer",
     page: "IMG-2568",
     tags: ["نهائي"],
@@ -1008,7 +918,7 @@ window.QUESTIONS = [
 
   // ==================== الوحدة 9: الهندسة المستوية والفراغية ====================
   {
-    id: 67,
+    id: 61,
     unit: "geometry",
     page: "IMG-2569",
     tags: ["نهائي", "3 درجات"],
@@ -1023,7 +933,7 @@ window.QUESTIONS = [
     explanation: `<strong>القوانين:</strong><br>• مساحة المستطيل = الطول × العرض = ${M.inline("6 × 2 = 12")}<br>• محيط المستطيل = 2 × (الطول + العرض) = ${M.inline("2 × (6 + 2) = 2 × 8 = 16")}.`
   },
   {
-    id: 68,
+    id: 62,
     unit: "geometry",
     page: "IMG-2570",
     tags: ["نهائي"],
@@ -1038,10 +948,10 @@ window.QUESTIONS = [
     explanation: `<strong>القوانين:</strong><br>• مساحة المربع = طول الضلع × نفسه = ${M.inline("5 × 5 = 25")}<br>• محيط المربع = طول الضلع × 4 = ${M.inline("5 × 4 = 20")}.`
   },
   {
-    id: 69,
+    id: 63,
     unit: "geometry",
     page: "IMG-2571",
-    tags: [],
+    tags: ["نهائي"],
     prompt: "مثلث طول قاعدته <strong>6 سم</strong> وارتفاعه <strong>8 سم</strong>، احسب <strong>مساحته</strong>:",
     options: [
       "48 سم²",
@@ -1053,10 +963,10 @@ window.QUESTIONS = [
     explanation: `<strong>القانون:</strong> مساحة المثلث = ${M.inline(M.frac(1, 2))} × القاعدة × الارتفاع.<br>بالتعويض: ${M.inline(`${M.frac(1, 2)} × 6 × 8 = 3 × 8 = 24`)} سم².`
   },
   {
-    id: 70,
+    id: 64,
     unit: "geometry",
     page: "IMG-2571",
-    tags: [],
+    tags: ["نهائي"],
     prompt: "مثلث أطوال أضلاعه <strong>61</strong> و <strong>42</strong> و <strong>57</strong> سم، احسب <strong>محيطه</strong>:",
     options: [
       "150 سم",
@@ -1068,10 +978,10 @@ window.QUESTIONS = [
     explanation: `<strong>القانون:</strong> محيط المثلث = مجموع أطوال أضلاعه الثلاثة.<br>بالتعويض: ${M.inline("61 + 42 + 57 = 160")} سم.`
   },
   {
-    id: 71,
+    id: 65,
     unit: "geometry",
     page: "IMG-2572",
-    tags: ["مهم"],
+    tags: ["نهائي"],
     prompt: `احسب <strong>المساحة والمحيط</strong> لدائرة نصف قطرها <strong>3</strong> (علماً بأن ${M.inline("π = 3.14")}):`,
     options: [
       "المساحة = 28.26 ، المحيط = 18.84",
@@ -1083,10 +993,10 @@ window.QUESTIONS = [
     explanation: `المساحة = ${M.inline("πr<sup>2</sup> = 3.14 × 3<sup>2</sup> = 3.14 × 9 = 28.26")}. والمحيط = ${M.inline("2πr = 2 × 3.14 × 3 = 18.84")}.`
   },
   {
-    id: 72,
+    id: 66,
     unit: "geometry",
     page: "IMG-2574",
-    tags: ["مهم"],
+    tags: ["نهائي"],
     prompt: "احسب <strong>المساحة الكلية والحجم</strong> لمكعب طول ضلعه <strong>3 سم</strong>:",
     options: [
       "المساحة الكلية = 27 سم² ، الحجم = 54 سم³",
@@ -1098,10 +1008,10 @@ window.QUESTIONS = [
     explanation: `المساحة الكلية ${M.inline("S = 6a<sup>2</sup> = 6 × 3<sup>2</sup> = 6 × 9 = 54")} سم². والحجم ${M.inline("V = a<sup>3</sup> = 3<sup>3</sup> = 27")} سم³.`
   },
   {
-    id: 73,
+    id: 67,
     unit: "geometry",
     page: "IMG-2575",
-    tags: ["مهم"],
+    tags: ["نهائي"],
     prompt: `أسطوانة نصف قطرها ${M.inline("r = 6")} وارتفاعها ${M.inline("h = 10")} (${M.inline("π = 3.14")})، احسب <strong>المساحة الكلية</strong> ${M.inline("S")}:`,
     options: [
       M.inline("602.88"),
@@ -1113,10 +1023,10 @@ window.QUESTIONS = [
     explanation: `${M.inline("S = 2πr<sup>2</sup> + 2πrh = 2(3.14)(36) + 2(3.14)(6)(10) = 226.08 + 376.8 = 602.88")}.`
   },
   {
-    id: 74,
+    id: 68,
     unit: "geometry",
     page: "IMG-2575",
-    tags: ["مهم"],
+    tags: ["نهائي"],
     prompt: `لنفس الأسطوانة (نصف قطرها ${M.inline("r = 6")} وارتفاعها ${M.inline("h = 10")} و ${M.inline("π = 3.14")})، احسب <strong>الحجم</strong> ${M.inline("V")}:`,
     options: [
       M.inline("602.88"),
